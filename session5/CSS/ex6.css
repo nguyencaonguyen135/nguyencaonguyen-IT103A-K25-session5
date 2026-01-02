@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    text-align: center;
+}
+
+.title {
+    color: #1e90ff;
+    font-size: 36px;
+    margin: 30px;
+}
+
+.doctor-card {
+    background: #e6f7ff;
+    width: 900px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.doctor-img {
+    width: 200px;
+    margin:auto;
+    border-radius: 10px;
+}
+
+.doctor-img img {
+    width: 100%;
+}
+
+.doctor-img:hover {
+    background-color: #e6f7ff;
+}
+
+.doctor-name {
+    color: #1e90ff;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.doctor-job {
+    color: #444;
+    font-size: 16px;
+}
+
+.service-list p {
+    font-size: 18px;
+    margin: 8px;
+}

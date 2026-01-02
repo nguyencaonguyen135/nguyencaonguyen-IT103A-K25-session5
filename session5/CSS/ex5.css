@@ -1,0 +1,22 @@
+section {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+h2 {
+    color: #1e90ff;
+}
+.submit {
+    background-color: #00bfff;
+    color: white;
+    border-color: black;
+    border-width: 2px;
+    cursor: pointer;
+    width: 80px;
+    height: 40px;
+
+}
+* {
+    line-height: 35px;
+    border-color: #1e90ff;
+    border-width: 1px;
+}

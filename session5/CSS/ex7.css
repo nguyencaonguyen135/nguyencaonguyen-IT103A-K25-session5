@@ -1,0 +1,23 @@
+body {
+    text-align: center;
+}
+.title-card {
+    background-color: whitesmoke;
+    color: blue;
+    width: 900px;
+    margin: auto;
+    padding: 10px;
+}
+.facility {
+    font-size: 15px;
+}
+.p1 {
+    color: red;
+}
+.hh2 {
+    color: #1e90ff;
+    font-size: 30px;
+}
+.hh1 {
+    font-size: 30px;
+}

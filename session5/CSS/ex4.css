@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+.introduction {
+    background-color: #f4f4f9;
+    margin: auto;
+    padding: 5px 20px;
+    width: 900px;
+}
+
+.title {
+    color: #1e90ff;
+    text-align: center;
+    margin-bottom: -20px;
+}
+
+.information {
+    font-size: 13px;
+}
+
+.descript {
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.title2 {
+    color: #1e90ff;
+    text-align: center;
+    margin-bottom: -10px;
+}
